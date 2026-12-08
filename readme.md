@@ -1,3 +1,6 @@
+> **Archived.** This repo is no longer maintained.
+> For tracing with Dapr, see the [Dapr docs](https://docs.dapr.io/operations/observability/tracing/).
+
 # Dapr PubSub with Dynatrace OpenTelemetry Tracing
 
 ## Prerequisites
